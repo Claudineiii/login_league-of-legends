@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 599;
+  display: flex;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  width: 1500px;
+  height: 800px;
+  margin: 50px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 1px -3px 28px 6px rgba(0, 0, 0, 0.78);
+  -webkit-box-shadow: 1px -3px 28px 6px rgba(0, 0, 0, 0.78);
+  -moz-box-shadow: 1px -3px 28px 6px rgba(0, 0, 0, 0.78);
+}
+
+.heroi-image {
+  /* A imagem ocupará automaticamente a segunda coluna (1fr) */
+  overflow: hidden;
+}
+
+.heroi-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.logo-riot img {
+  width: 300px;
+}
+
+.logo-riot {
+  display: flex;
+  justify-content: center;
+}
+
+.titulo {
+  display: flex;
+  justify-content: center;
+}
+
+.titulo h1 {
+  font-size: 1rem;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+input {
+  width: 300px;
+  margin: 0 10%;
+  background-color: #f9f9f9;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  padding: 15px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  outline: none;
+}
+
+input:focus {
+  border-color: #111;
+  background-color: #fff;
+}
+
+.social-links {
+  display: flex;
+  list-style-type: none;
+  gap: 13px;
+  justify-content: center;
+}
+
+/* O link vira o "quadrado" colorido */
+.social-links li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 30px;
+  border-radius: 6px; /* Arredondamento suave */
+  transition: filter 0.2s;
+}
+
+.social-links img {
+  width: 35px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.social-links li:nth-child(1) a {
+  background-color: #1877f2;
+}
+
+.social-links li:nth-child(2) a {
+  background-color: #ffffff;
+  border: 1px solid #ebebeb;
+}
+
+.social-links li:nth-child(3) a {
+  background-color: #000000;
+}
+
+.social-links li:nth-child(4) a {
+  background-color: #107c10;
+}
+
+.social-links li:nth-child(5) a {
+  background-color: #00439c;
+}
+
+/* Efeito ao passar o mouse */
+.social-links li a:hover {
+  filter: brightness(1.1);
+}
+
+.manter-lgn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  margin: 15px 0 0 80px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #978f8f;
+  font-weight: bold;
+
+  white-space: nowrap;
+}
+
+.manter-lgn input[type="checkbox"] {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  accent-color: #111;
+}
+
+.botao-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  background-color: transparent;
+  border: 2px solid #ededed;
+  border-radius: 20px;
+  margin: 75px auto;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botao-login:hover {
+  border-color: #111;
+}
+
+.botao-login img {
+  width: 25px;
+  opacity: 0.2; /* Fica clarinho se os campos estiverem vazios */
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: auto; /* Empurra o footer para o final da seção branca */
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+footer a {
+  font-size: 11px;
+  color: #111;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+footer span {
+  color: #000000;
+  font-weight: 600;
+}
+
+footer p {
+  font-size: 9px;
+  color: #999;
+  line-height: 1.4;
+  max-width: 250px;
+}
+
+footer .version {
+  font-size: 10px;
+  color: #ccc;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.heroi-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.2s ease-in-out, transform 0.5s ease-in-out;
+  opacity: 0;
+}
